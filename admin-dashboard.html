@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard — Campus Ride</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <nav class="site-nav">
+            <div class="logo"><strong>Campus Ride</strong></div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="student-registration.html">Register</a>
+                <a href="student-login.html">Login</a>
+                <a href="student-dashboard.html">Dashboard</a>
+                <a href="transport-booking.html">Book</a>
+                <a href="admin-dashboard.html">Admin</a>
+                <a href="about.html">About</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="card">
+            <!-- Admin capabilities bullet list -->
+            <h1>Admin Dashboard</h1>
+            <p class="muted-note">School staff can manage the fleet, routes, student registrations, and approval decisions.</p>
+            <ul class="feature-list">
+                <li>Add buses with identifiers, routes, drivers, and pickup windows.</li>
+                <li>Create or edit routes that pair pickup points with schools.</li>
+                <li>View registered students awaiting approval.</li>
+                <li>Approve or reject transport requests.</li>
+                <li>Remove students who no longer require service.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <!-- Forms to add buses/routes -->
+            <h2>Fleet & Route Management</h2>
+            <form id="route-form">
+                <label for="bus-number">Bus number</label>
+                <input id="bus-number" name="bus-number" type="text" placeholder="e.g. Bus 4" required>
+
+                <label for="route-name">Route name</label>
+                <input id="route-name" name="route-name" type="text" placeholder="e.g. Rumuola → School" required>
+
+                <button class="button" type="submit">Add bus / route</button>
+            </form>
+
+            <div class="table-panel">
+                <table id="route-table">
+                    <thead>
+                        <tr>
+                            <th>Bus</th>
+                            <th>Route</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Bus 1</td>
+                            <td>GRA → School</td>
+                        </tr>
+                        <tr>
+                            <td>Bus 2</td>
+                            <td>Rumuola → School</td>
+                        </tr>
+                        <tr>
+                            <td>Bus 3</td>
+                            <td>Ada George → School</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="card">
+            <!-- Transport requests -->
+            <h2>Pending Transportation Requests</h2>
+            <p class="muted-note">Select a request to approve or reject; use the student table below to quickly remove inactive riders.</p>
+            <div class="grid">
+                <div class="card">
+                    <h3>Request queue</h3>
+                    <ul class="feature-list">
+                        <li><strong>Pending:</strong> 24 students waiting.</li>
+                        <li><strong>Approved:</strong> 112 active riders.</li>
+                        <li><strong>Rejected:</strong> 3 out-of-coverage requests.</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Student removals</h3>
+                    <p>Flag a student to remove them from the vehicle roster once they withdraw.</p>
+                    <button class="button logout-btn">Remove selected student</button>
+                    <p class="inline-note">This action also logs the user out of the admin view.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Remember to log out after approving requests for the day.</p>
+    </footer>
+    <script src="main.js" defer></script>
+</body>
+</html>

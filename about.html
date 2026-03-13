@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Campus Ride</title>
+
+    <!--
+        Inter font from Google Fonts — loaded here so it applies site-wide.
+        "Inter" is a highly legible sans-serif designed for screens.
+        We pull weights 400 (regular), 600 (semi-bold) and 700 (bold).
+    -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Shared stylesheet for colours, typography, layout, components -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ── NAVIGATION ─────────────────────────────────────────────
+         Shared across every page. main.js will add "active" class
+         to the "About" link automatically based on the URL.
+    ─────────────────────────────────────────────────────────────── -->
+    <header>
+        <nav class="site-nav">
+            <div class="logo"><strong>Campus Ride</strong></div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="student-registration.html">Register</a>
+                <a href="student-login.html">Login</a>
+                <a href="student-dashboard.html">Dashboard</a>
+                <a href="transport-booking.html">Book</a>
+                <a href="admin-dashboard.html">Admin</a>
+                <a href="about.html">About</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ── INTRO SECTION ─────────────────────────────────── -->
+        <section class="card">
+            <h1>About Campus Ride</h1>
+            <p>
+                Campus Ride is a student transportation portal that handles
+                every step of the journey — from first-time registration through
+                route booking to admin approval — inside a single, consistent
+                web experience. All forms, dashboards, and status indicators
+                share one stylesheet and one JavaScript file so the look and
+                behaviour stay uniform across every page.
+            </p>
+            <p class="muted-note" style="margin-top: 0.75rem;">
+                The frontend is built with plain HTML, CSS, and JavaScript and
+                is designed to be connected to a real school database and admin
+                API when the project moves to a production environment.
+            </p>
+        </section>
+
+        <!-- ── HOW IT WORKS — Workflow timeline ──────────────────
+             A numbered step-by-step list showing a student's
+             complete journey from registration to boarding.
+             Styled with the .timeline rules in styles.css.
+             The connecting vertical line and numbered circles
+             are drawn entirely with CSS — no extra images needed.
+        ──────────────────────────────────────────────────────── -->
+        <section class="card">
+            <h2>How It Works — Student Journey</h2>
+            <p class="muted-note">
+                Follow these six steps to go from new student to confirmed rider.
+            </p>
+
+            <ol class="timeline">
+
+                <!-- Step 1 -->
+                <li>
+                    <span class="step-num" aria-hidden="true">1</span>
+                    <div class="step-body">
+                        <p class="step-title">Create your account</p>
+                        <p class="step-desc">
+                            Visit the <a href="student-registration.html"
+                            style="color:var(--accent);font-weight:600;">Register</a>
+                            page and fill in your full name, student ID, school,
+                            class, email address, and a password. This links your
+                            identity to the transport system.
+                        </p>
+                    </div>
+                </li>
+
+                <!-- Step 2 -->
+                <li>
+                    <span class="step-num" aria-hidden="true">2</span>
+                    <div class="step-body">
+                        <p class="step-title">Log in</p>
+                        <p class="step-desc">
+                            Use your email or student ID plus your password on the
+                            <a href="student-login.html"
+                            style="color:var(--accent);font-weight:600;">Login</a>
+                            page. A successful login redirects you straight to your
+                            personal dashboard.
+                        </p>
+                    </div>
+                </li>
+
+                <!-- Step 3 -->
+                <li>
+                    <span class="step-num" aria-hidden="true">3</span>
+                    <div class="step-body">
+                        <p class="step-title">Book a ride</p>
+                        <p class="step-desc">
+                            On the <a href="transport-booking.html"
+                            style="color:var(--accent);font-weight:600;">Book</a>
+                            page, choose your school, preferred pickup location,
+                            bus route, and departure time. The live preview panel
+                            updates instantly to show the driver name, available
+                            seats, arrival time, and the full stop timeline.
+                        </p>
+                    </div>
+                </li>
+
+                <!-- Step 4 -->
+                <li>
+                    <span class="step-num" aria-hidden="true">4</span>
+                    <div class="step-body">
+                        <p class="step-title">Await admin approval</p>
+                        <p class="step-desc">
+                            Your request enters a <strong>Pending</strong> state
+                            visible on your dashboard. A school administrator
+                            reviews the request in the Admin Dashboard and either
+                            approves or rejects it.
+                        </p>
+                    </div>
+                </li>
+
+                <!-- Step 5 -->
+                <li>
+                    <span class="step-num" aria-hidden="true">5</span>
+                    <div class="step-body">
+                        <p class="step-title">Check your status</p>
+                        <p class="step-desc">
+                            Return to the <a href="student-dashboard.html"
+                            style="color:var(--accent);font-weight:600;">Dashboard</a>
+                            to see your latest status badge —
+                            <strong style="color:#b36200;">Pending</strong>,
+                            <strong style="color:#156c46;">Approved</strong>, or
+                            <strong style="color:#b5203e;">Rejected</strong>.
+                            If approved, your bus number and driver name appear
+                            in the Transport Details card.
+                        </p>
+                    </div>
+                </li>
+
+                <!-- Step 6 -->
+                <li>
+                    <span class="step-num" aria-hidden="true">6</span>
+                    <div class="step-body">
+                        <p class="step-title">Board and log out</p>
+                        <p class="step-desc">
+                            Head to your pickup point at the time shown on your
+                            booking confirmation. After each session, press the
+                            <strong>Logout</strong> button on the dashboard to
+                            protect your account.
+                        </p>
+                    </div>
+                </li>
+
+            </ol>
+        </section>
+
+        <!-- ── PROBLEM & SOLUTION ──────────────────────────────── -->
+        <section class="card grid grid-two">
+
+            <div>
+                <!-- The Problem -->
+                <h2>The Problem</h2>
+                <p class="muted-note" style="margin-bottom: 0.75rem;">
+                    In many academic institutions, managing daily student transportation is chaotic.
+                </p>
+                <ul class="feature-list" style="margin-top: 0;">
+                    <li><strong>Paper-based tracking:</strong> Relying on physical rosters makes it impossible to know who is actually on the bus in real-time.</li>
+                    <li><strong>No seat visibility:</strong> Students wait at stops without knowing if the approaching bus is already full.</li>
+                    <li><strong>Admin overload:</strong> Processing route changes and approvals manually takes hours mapping students to available buses.</li>
+                </ul>
+            </div>
+
+            <div>
+                <!-- The Solution -->
+                <h2>The Solution</h2>
+                <p class="muted-note" style="margin-bottom: 0.75rem;">
+                    Campus Ride digitizes the entire transit layer into a self-serve portal.
+                </p>
+                <ul class="feature-list" style="margin-top: 0;">
+                    <li><strong>Centralized Booking:</strong> Students lock in their routes and stops digitally before leaving home.</li>
+                    <li><strong>Live Capacity:</strong> The booking panel shows exactly how many seats are left on a given bus.</li>
+                    <li><strong>Admin Dashboard:</strong> Staff can approve requests with one click, and easily add new fleet vehicles as demand grows.</li>
+                </ul>
+            </div>
+
+        </section>
+
+        <!-- ── TECHNICAL STACK ────────────────────────────────── -->
+        <section class="card">
+            <h2>Technical Implementation</h2>
+            <p class="muted-note">
+                This project was built as a clean, component-driven frontend blueprint, ready to be wired to a backend API.
+            </p>
+            
+            <div class="grid grid-two" style="margin-top: 1.5rem;">
+                <div>
+                    <h3>Frontend Architecture</h3>
+                    <ul class="feature-list">
+                        <li><strong>Semantic HTML5:</strong> Fully accessible forms, tables, and navigation structures.</li>
+                        <li><strong>Vanilla CSS3:</strong> Built entirely without frameworks. Uses a custom CSS Variable token system (<code>--accent</code>, <code>--panel</code>, <code>--text</code>) to ensure consistent spacing, typography, and a modern flat-design aesthetic.</li>
+                        <li><strong>Responsive Grid:</strong> Uses CSS Grid and Flexbox to seamlessly adapt from desktop administrators to mobile-browsing students.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Interactive Logic</h3>
+                    <ul class="feature-list">
+                        <li><strong>Vanilla JavaScript (ES6+):</strong> A single, heavily-commented <code>main.js</code> file handles all DOM manipulation without React or jQuery dependencies.</li>
+                        <li><strong>State Simulation:</strong> The transport booking page dynamically filters route data (driver name, stops, seats) based on user selection in real-time.</li>
+                        <li><strong>Event Delegation:</strong> Handles form submissions, status toggles, and dynamic table row generation efficiently.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ── FOOTER ─────────────────────────────────────────────── -->
+    <footer>
+        <p>Campus Ride — Student Transportation Portal &bull; Built with HTML, CSS &amp; JavaScript</p>
+    </footer>
+
+    <!--
+        main.js is deferred so it runs AFTER the DOM is fully parsed.
+        This means all getElementById / querySelector calls will find
+        their targets without needing to wait for window.onload.
+    -->
+    <script src="main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Login — Campus Ride</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <nav class="site-nav">
+            <!-- Navigation stays consistent -->
+            <div class="logo"><strong>Campus Ride</strong></div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="student-registration.html">Register</a>
+                <a href="student-login.html">Login</a>
+                <a href="student-dashboard.html">Dashboard</a>
+                <a href="transport-booking.html">Book</a>
+                <a href="admin-dashboard.html">Admin</a>
+                <a href="about.html">About</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="card">
+            <!-- Login workflow -->
+            <h1>Student Login</h1>
+            <p class="muted-note">Authenticate with either email or Student ID paired with a password.</p>
+            <form id="login-form">
+                <label for="login-identifier">Email or Student ID</label>
+                <input id="login-identifier" name="login-id" type="text" required>
+
+                <label for="login-password">Password</label>
+                <input id="login-password" name="login-password" type="password" required>
+
+                <button class="button" type="submit">Sign in</button>
+            </form>
+            <p id="login-result" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Need to register first? Go to the registration page above.</p>
+    </footer>
+    <script src="main.js" defer></script>
+</body>
+</html>

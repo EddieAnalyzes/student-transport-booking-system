@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Ride — Student Transportation Portal</title>
+    <meta name="description" content="Campus Ride is a student transport portal for registration, booking, and route management.">
+
+    <!--
+        Inter font from Google Fonts — clean, legible sans-serif for screens.
+        Weights: 400 (regular), 600 (semi-bold), 700 (bold), 800 (extra-bold).
+        preconnect hints tell the browser to open the connection early.
+    -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Shared styles: colours, layout, typography, and all components -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <!-- Site navigation shared across pages -->
+        <nav class="site-nav">
+            <div class="logo">
+                <strong>Campus Ride</strong>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="student-registration.html">Register</a>
+                <a href="student-login.html">Login</a>
+                <a href="student-dashboard.html">Dashboard</a>
+                <a href="transport-booking.html">Book</a>
+                <a href="admin-dashboard.html">Admin</a>
+                <a href="about.html">About</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero card">
+            <div class="hero-content">
+                <span class="badge-pill">Campus Transportation Blueprint</span>
+                <h1>Beautifully wired student transit</h1>
+                <p>Follow a clean, branded journey from sign-up through booking and admin approval without leaving the browser. Every page reuses navigation, shared styles, and centralized scripts so the experience feels cohesive.</p>
+                <div class="hero-actions">
+                    <a class="button" href="student-registration.html">Register now</a>
+                    <a class="button" href="transport-booking.html">Book a ride</a>
+                    <a class="button" href="student-dashboard.html">View dashboard</a>
+                </div>
+                <div class="hero-grid">
+                    <div class="hero-stat">
+                        <h3>Responsive pages</h3>
+                        <p>Each layout (home, registration, login, booking, dashboard, admin, about) adapts to phones, tablets, and desktops.</p>
+                    </div>
+                    <div class="hero-stat">
+                        <h3>Interactions powered centrally</h3>
+                        <p>All UI behaviors live in `main.js`, ensuring no inline scripts or duplicate logic.</p>
+                    </div>
+                    <div class="hero-stat">
+                        <h3>Status clarity</h3>
+                        <p>Badges for pending, approved, and rejected requests stay consistent across every dashboard screen.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="card">
+            <!-- Overview of required features -->
+            <h2>Features of the Transportation Website</h2>
+            <ul class="feature-list">
+                <li>Student registration with name, ID, school, class, email, and password.</li>
+                <li>Secure login using email or student ID + password.</li>
+                <li>Booking interface for selecting school, pickup point, route, and departure time.</li>
+                <li>Student dashboard summarizing profile, transport status, pickup location, bus number, driver, and logout.</li>
+                <li>Admin tools to add buses, routes, approve requests, and remove students.</li>
+                <li>Route management table and transport status indicators (pending/approved/rejected).</li>
+            </ul>
+        </section>
+
+        <section class="card grid grid-two">
+            <!-- Pages list -->
+            <div>
+                <h3>Pages to Build</h3>
+                <ul class="feature-list">
+                    <li>Home overview (this page).</li>
+                    <li>Student registration page.</li>
+                    <li>Student login page.</li>
+                    <li>Student dashboard with status and logout.</li>
+                    <li>Transport booking experience.</li>
+                    <li>Admin dashboard for buses/routes.</li>
+                    <li>About page summarizing workflow.</li>
+                </ul>
+            </div>
+            <!-- Route management example -->
+            <div>
+                <h3>Sample Routes</h3>
+                <div class="table-panel">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Bus</th>
+                                <th>Route</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Bus 1</td>
+                                <td>GRA → School</td>
+                            </tr>
+                            <tr>
+                                <td>Bus 2</td>
+                                <td>Rumuola → School</td>
+                            </tr>
+                            <tr>
+                                <td>Bus 3</td>
+                                <td>Ada George → School</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Live route snapshot</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>Morning route</h3>
+                    <p>Bus 1 leaves GRA at 6:00 AM, passes National Library by 6:20 AM, and arrives at Hillcrest School by 6:45 AM.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Afternoon return</h3>
+                    <p>Students jump on at the campus gate after classes, then Cab 2 returns through Stadium Road before evening.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Admin view</h3>
+                    <p>Admin dashboard adds routes, approves students, and removes riders, keeping the manifest clean.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Experience highlights</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>Student-first flows</h3>
+                    <p>Registration, login, dashboard, booking, and logout all reflect how a rider would move through the system.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Admin controls</h3>
+                    <p>Admin can add buses/routes, approve requests, and see remover actions, matching the provided spec.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Route clarity</h3>
+                    <p>Routes table with sample entries plus JS-driven additions keeps management structured.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Status transparency</h3>
+                    <p>Badges toggle to highlight pending, approved, or rejected so students always know their status.</p>
+                </div>
+            </div>
+            <div class="cta-panel">
+                <p class="muted-note">This home page now outlines every page, feature, and expected interaction from the requirements list.</p>
+                <span>Navigate using the header or open multiple pages side-by-side to explore each experience.</span>
+            </div>
+        </section>
+
+        <section class="card">
+            <!-- Transport statuses -->
+            <h2>Transport Status Expectations</h2>
+            <p class="muted-note">Students should be able to view whether their request is pending, approved, or rejected.</p>
+            <div class="status-row">
+                <span class="status-badge pending">Pending</span>
+                <span class="status-badge approved">Approved</span>
+                <span class="status-badge rejected">Rejected</span>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <!-- Footer reminder -->
+        <p>Remember to log out after every session for safety.</p>
+    </footer>
+    <script src="main.js" defer></script>
+</body>
+</html>

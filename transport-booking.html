@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transport Booking | Campus Ride</title>
+    <meta name="description" content="Choose your school, pickup location, and bus route to request student transportation with live route previews and seat availability.">
+    <meta name="keywords" content="student transport, route booking, campus bus, school pickup, bus request">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Campus Ride Transport Booking">
+    <meta property="og:description" content="Pick a school, route, and pickup point; view seats, driver info, and the next stops in real time.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://campusride.example.com/transport-booking.html">
+    <meta property="og:image" content="https://campusride.example.com/assets/booking-preview.png">
+    <link rel="canonical" href="https://campusride.example.com/transport-booking.html">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="site-nav">
+            <div class="logo"><strong>Campus Ride</strong></div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="student-registration.html">Register</a>
+                <a href="student-login.html">Login</a>
+                <a href="student-dashboard.html">Dashboard</a>
+                <a href="transport-booking.html">Book</a>
+                <a href="admin-dashboard.html">Admin</a>
+                <a href="about.html">About</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="card">
+            <!-- Booking form to choose school, pickup, and time -->
+            <h1>Transport Booking</h1>
+            <p class="muted-note">Capture school, desired pickup point, bus route, and pickup time in a single form.</p>
+            <form id="booking-form">
+                <label for="booking-school">School</label>
+                <select id="booking-school" name="school" required>
+                    <option value="">Select school</option>
+                    <option value="Hillcrest High">Hillcrest High</option>
+                    <option value="Riverside Academy">Riverside Academy</option>
+                    <option value="Star City College">Star City College</option>
+                </select>
+
+                <label for="booking-pickup">Pickup location</label>
+                <select id="booking-pickup" name="pickup" required>
+                    <option value="">Select pickup</option>
+                    <option value="GRA Gate">GRA Gate</option>
+                    <option value="Rumuola Junction">Rumuola Junction</option>
+                    <option value="Ada George Roundabout">Ada George Roundabout</option>
+                </select>
+
+                <label for="booking-route">Route (bus)</label>
+                <select id="booking-route" name="route" required>
+                    <option value="">Select route</option>
+                    <option value="Bus 1">Bus 1 → GRA</option>
+                    <option value="Bus 2">Bus 2 → Rumuola</option>
+                    <option value="Bus 3">Bus 3 → Ada George</option>
+                </select>
+
+                <label for="booking-time">Pickup time</label>
+                <input id="booking-time" name="pickup-time" type="time" required>
+
+                <button class="button" type="submit">Request transport</button>
+            </form>
+
+            <p id="booking-summary" class="muted-note" aria-live="polite"></p>
+        </section>
+
+        <section class="card booking-panel">
+            <!-- Interactive route preview -->
+            <h2>Live route preview</h2>
+            <p id="route-preview" class="muted-note" aria-live="polite">Select a route to see the driver, schedule, and seat availability.</p>
+            <p class="muted-note">Driver: <strong id="route-driver">—</strong></p>
+
+            <div class="booking-meta">
+                <div class="status-row">
+                    <span class="status-badge approved">Seats: <strong id="available-seats">—</strong></span>
+                    <span class="status-badge pending">Next arrival: <strong id="arrival-time">—</strong></span>
+                    <span class="status-badge approved">Next stop: <strong id="next-stop">—</strong></span>
+                </div>
+            </div>
+
+            <h3>Route timeline</h3>
+            <ul id="route-timeline" class="feature-list" aria-live="polite">
+                <li>Select a route above to preview upcoming stops.</li>
+            </ul>
+
+            <p id="pickup-hint" class="muted-note">Choose a pickup location to display the matching pickup window.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Submit the request above, then the admin can approve or reject it.</p>
+    </footer>
+    <script src="main.js" defer></script>
+</body>
+</html>
